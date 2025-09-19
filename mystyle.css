@@ -1,0 +1,190 @@
+.product-image {
+  width: 300px;
+  height: 300px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #c6cf75;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header a {
+    color: rgb(88, 94, 6);
+    text-decoration: none;
+    font-size: 2em;
+    font-weight: bold;
+    font-family: 'Georgia', serif; 
+}
+
+.content {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#story {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+blockquote {
+    font-style: italic;
+    color: #555;
+    margin: 20px auto;
+    max-width: 600px;
+    padding: 10px 20px;
+    border-left: 5px solid #4CAF50;
+    background-color: #e8f5e9;
+}
+
+video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#drinks-list table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#drinks-list table tr {
+    border-bottom: 1px solid #ddd;
+}
+
+#drinks-list table tr:last-child {
+    border-bottom: none;
+}
+
+#drinks-list table td {
+    padding: 20px;
+    vertical-align: top;
+}
+
+.product-image {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+    transform: scale(1.05);
+}
+
+figcaption {
+    font-size: 8px; 
+    color: #555; 
+    margin-top: 5px;
+}
+#drinks-list ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#drinks-list ul li {
+    margin-bottom: 10px;
+}
+
+#drinks-list ul h3 {
+    margin: 0;
+    color: #333;
+}
+
+#cost {
+    color: #838d2c;
+    font-weight: bold;
+    font-size: 19.2px;
+}
+
+details {
+    background-color: #e8f5e9;
+    border: 1px solid #d4e9d7;
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+details:hover {
+    background-color: #d4e9d7;
+}
+
+summary {
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+.Ending{ 
+    font-size: 12px;
+    font-weight: 100;
+}
+
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.footer h3 {
+    margin-top: 0;
+    font-size: 25px;
+}
+
+/**/
+
+.category {
+    text-align: center;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.category nav {
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.category nav a {
+    text-decoration: none;
+    color: white;
+    background-color: #838d2c; 
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.category nav a:hover {
+    background-color: #585e06; 
+    transform: translateY(-2px); 
+}
+
+
+
